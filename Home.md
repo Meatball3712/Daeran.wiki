@@ -7,3 +7,7 @@ Daeran is planned to be a Strategic Role Playing Game. Players will take on the 
 ## [[Influences]]
 
 ## [[Game Systems]]
+
+## [[Assets]]
+
+## [[Story Bible]]
