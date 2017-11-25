@@ -4,14 +4,14 @@
 
 Classic RPG inventory with slots for different pieces of gear. The slots will be: 
 
-Head(helmets, diadems, necklaces, hats)
-Chest(breastplate, tunic, shirt)
-Arms(bracers, armbands)
-Back(cloaks backpacks)
-Hands(gloves, rings)
-Waist(belt, quivers, pouches)
-Legs (pants, greaves, skirts)
-Feet(boots, socks, ankle jewellery) 
+Head(helmets, diadems, necklaces, hats)  
+Chest(breastplate, tunic, shirt)  
+Arms(bracers, armbands)  
+Back(cloaks backpacks)  
+Hands(gloves, rings)  
+Waist(belt, quivers, pouches)  
+Legs (pants, greaves, skirts)  
+Feet(boots, socks, ankle jewellery)   
 
 The slots are not limited strictly to one item per slot, if it makes feasible sense for the other item to be worn in tandem with the first it can be. Generally speaking this means you can wear four or five rings per hand as well as gloves or gauntlets. If you want to wear a necklace with a helmet it lets you. But you can't put on a skull cap and a great-helm.
 
