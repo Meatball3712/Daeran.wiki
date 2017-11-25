@@ -21,9 +21,9 @@ Stats for all characters both player and non player should all have the same sou
 
 ### Min and Max
 
-Primary attributes can be between 1 and 10. Human Average is 3.
+Primary attributes can be between 1 and 10. Human Average is 4.
 
-Sub Attributes are also between 1 and 10. Human average is 3.
+Sub Attributes are between 1 and 50. Human average is 20
 
 ### Primary and Sub Attributes
 
@@ -32,6 +32,8 @@ Power = Strength + Willpower
 Reflexes = Dexterity + Perception
 
 Intelligence = Reasoning + Wit
+
+Constitution = Fitness + Health
 
 ### Derived Attributes
 
