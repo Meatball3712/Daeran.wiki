@@ -43,7 +43,7 @@ Perception + Wit / 2 = Initiative
 
 Willpower + Reasoning / 2 = Mental Resistance
 
-Action Points = Reflexes
+Action Points = Reflexes + Fitness
 
 ## Abilities
 
