@@ -2,6 +2,8 @@
 
 ## Turn Based
 
+### Feel
+
 Combat will be turn based in the manner of one team of characters be they players or AI driven will take the movement and other actions of each member of their team then end their turn before it becomes the opposing sides turn to do the same, taking movement and other actions for every member of their team before they end their turn and it swaps back to the first team. Turns will be timed for human players in a manner that is still to be decided, number of seconds per team member or a flat rate are both options.
 
 ## Grid Based
