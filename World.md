@@ -1,0 +1,7 @@
+# World
+
+## Sandbox
+
+The key I believe for a sandbox is to try and make things as seamless and non-gated as possible. If you offer up a city destination to someone they should be able to explore the city and interact with everyone in it with few limitations. Limitations if they do exist should strive to be as immersive as possible, no invisible walls or doors that are impossible to unlock just because. Guards stop people from entering the palace but you do have the option to ignore their conversation and try to walk past.  This also means setting up potential conflict and gameplay everywhere to be discovered organically as people go along as opposed to large neon flashing signs pointing this way to a challenge which is very carefully laid out and designed for a specific power level/item combination. This often means having a pool that is several kilometres across but only 1cm deep. The trick will be making systems that are deep for the world but very easy to copypasta and hide the similarities in external differences or twist one part of it to make it seem very different. Different textures, maybe change sprites to have different weapons/hats? That kinda thing.
+
+As for the world itself and where or not to have clearly defined over-world with separate maps or all integrated with hidden load screens 
